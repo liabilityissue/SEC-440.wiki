@@ -1,0 +1,1 @@
+* https://docs.vyos.io/en/latest/cli.html
