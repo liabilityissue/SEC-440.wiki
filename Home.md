@@ -1,1 +1,1 @@
-Welcome to the SEC-440 wiki! This is going to be my tech journal for SEC-440. After completing this, this will be archived/private
+Welcome to the SEC-440 wiki! This is going to be my tech journal for SEC-440. After completing this course, this will be archived/private
