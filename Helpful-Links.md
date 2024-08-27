@@ -1,1 +1,1 @@
-* https://docs.vyos.io/en/latest/cli.html
+* [vyos configuration](https://docs.vyos.io/en/latest/cli.html)
