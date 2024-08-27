@@ -26,12 +26,21 @@ _Commands(switch x to numbers you need)_
 * config
 * show configuration
 * set interfaces ethernet ethx address x.x.x.x/x
-* set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
-* set service dns forwarding listen-address 10.0.5.2
-* set service dns forwarding allow-from 10.0.5.0/24
+* set protocols static route x.x.x.x/x next-hop x.x.x.x
+* set service dns forwarding listen-address x.x.x.x
+* set nat source rule 10 outbound-interface 'eth0'
+* set nat source rule 10 source address '0.0.0.0/0'
+* set nat source rule 10 translation address 'masquerade
+* set service dns forwarding allow-from x.x.x.x/x
 * commit(do right after each command above)
 * save(do right after each command above)
 
 **Setting up xubuntu machines**
 
 _Cabling_
+* 3 network adaptors
+* First adaptor: SEC-440-01-WAN
+* Second adaptor: SEC-440-01-LAN-julia.light
+* Third adaptor:SEC-440-01-OPT-julia.light
+
+_Commands_
