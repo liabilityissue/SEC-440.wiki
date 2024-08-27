@@ -14,4 +14,17 @@ _Configure and Network the following systems._
 * Your LAN based systems should also have a redundant default gateway of 10.0.5.1 where either of the two routers providing gateway services can be taken offline without an interruption in service.
 * No vyos firewall zones or rules are required for Project 1.
 
-**Challenges**
+**Setting up vyos01 and vyos02**
+
+_Cabling_
+* 3 network adaptors
+* First adaptor: SEC-440-01-WAN
+* Second adaptor: SEC-440-01-LAN-julia.light
+* Third adaptor:SEC-440-01-OPT-julia.light
+
+_Commands(switch x to numbers you need)_
+* config
+* show configuration
+* set interfaces ethernet ethx address x.x.x.x/x
+* commit
+* save
