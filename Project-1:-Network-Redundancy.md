@@ -35,7 +35,7 @@ _Commands(switch x to numbers you need)_
 * commit(do right after each command above)
 * save(do right after each command above)
 
-**Setting up xubuntu machines**
+**Setting up web01**
 
 _Cabling_
 * 3 network adaptors
@@ -44,3 +44,5 @@ _Cabling_
 * Third adaptor:SEC-440-01-OPT-julia.light
 
 _Commands_
+* nmtui
+* 
