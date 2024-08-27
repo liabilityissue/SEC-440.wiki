@@ -26,5 +26,12 @@ _Commands(switch x to numbers you need)_
 * config
 * show configuration
 * set interfaces ethernet ethx address x.x.x.x/x
-* commit
-* save
+* set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+* set service dns forwarding listen-address 10.0.5.2
+* set service dns forwarding allow-from 10.0.5.0/24
+* commit(do right after each command above)
+* save(do right after each command above)
+
+**Setting up xubuntu machines**
+
+_Cabling_
