@@ -50,7 +50,7 @@ _Commands_
 * Enter IP addresses
 * systemctl reboot
 
-**Setting up xubuntu-wan**
+**Setting up xubuntu-lan and xubuntu-wan**
 
 _Cabling_
 * 3 network adaptors
@@ -58,10 +58,9 @@ _Cabling_
 * Second adaptor: SEC-440-01-LAN-julia.light
 * Third adaptor:SEC-440-01-OPT-julia.light
 
-**Setting up xubuntu-lan**
-
-_Cabling_
-* 3 network adaptors
-* First adaptor: SEC-440-01-WAN
-* Second adaptor: SEC-440-01-LAN-julia.light
-* Third adaptor:SEC-440-01-OPT-julia.light
+_SetUp_
+* In the upper right hand corner to the left of the bell you will see a network symbol press that
+* Press edit connections
+* Go through each connection and press IPv4 settings tab
+* Add Ip address, netmask and gateway
+* **IMPORTANT IN THE FIRST WIRED CONNECTION ADD DNS SERVER**
