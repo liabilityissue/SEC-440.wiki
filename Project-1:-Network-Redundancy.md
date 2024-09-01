@@ -45,4 +45,23 @@ _Cabling_
 
 _Commands_
 * nmtui
-* 
+* Press enter for edit a connection
+* Stay in the ens network and use arrows to go to edit
+* Enter IP addresses
+* systemctl reboot
+
+**Setting up xubuntu-wan**
+
+_Cabling_
+* 3 network adaptors
+* First adaptor: SEC-440-01-WAN
+* Second adaptor: SEC-440-01-LAN-julia.light
+* Third adaptor:SEC-440-01-OPT-julia.light
+
+**Setting up xubuntu-lan**
+
+_Cabling_
+* 3 network adaptors
+* First adaptor: SEC-440-01-WAN
+* Second adaptor: SEC-440-01-LAN-julia.light
+* Third adaptor:SEC-440-01-OPT-julia.light
