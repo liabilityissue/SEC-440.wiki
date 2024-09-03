@@ -67,4 +67,4 @@ _SetUp_
 
 **Reflection**
 
-Somethings were interesting to try to figure out because I am taking two of the pre-reqs at the same time but I was able to figure some of the things out. The biggest thing was setting up vyos was fun to set up because I haven't done it before. 
+Somethings were interesting to try to figure out because I am taking two of the pre-reqs at the same time but I was able to figure some of the things out. The biggest thing was setting up vyos was fun and hard to set up because I haven't done it before. Once I learned the commands it was easy to set up.
