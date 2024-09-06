@@ -90,3 +90,4 @@ _SetUp_
 Somethings were interesting to try to figure out because I am taking two of the pre-reqs at the same time but I was able to figure some of the things out. The biggest thing was setting up vyos was fun and hard to set up because I haven't done it before. Once I learned the commands it was easy to set up. Some things I have had to try to figure out but if I can't figure it out Ali has pointed me in the right direction.
 
 **Video**
+* https://drive.google.com/file/d/1uFBIneOP3W7qFmUMfHcBv6lXIfHnHo--/view?usp=sharing
