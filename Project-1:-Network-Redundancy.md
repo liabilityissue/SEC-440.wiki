@@ -30,8 +30,15 @@ _Commands(switch x to numbers you need)_
 * set service dns forwarding listen-address x.x.x.x
 * set nat source rule 10 outbound-interface 'eth0'
 * set nat source rule 10 source address '0.0.0.0/0'
-* set nat source rule 10 translation address 'masquerade
+* set nat source rule 10 translation address 'masquerade'
 * set service dns forwarding allow-from x.x.x.x/x
+* set nat destination rule 20 port 80
+* set nat destination rule 20 inbound-interface eth0
+* set nat destination rule 20 translation address x.x.x.x
+* set nat destination rule 20 protocol tcp
+* set nat destination rule 30 port 22
+* set nat destination rule 30 translation address x.x.x.x
+* set nat destination rule 30inbound interface eth0
 * commit(do right after each command above)
 * save(do right after each command above)
 
@@ -49,6 +56,19 @@ _Commands_
 * Stay in the ens network and use arrows to go to edit
 * Enter IP addresses
 * systemctl reboot
+
+_Setting Up 2fa_
+* sudo yum search epel
+* sudo yum install epel-release
+* sudo yum install google-authenticator qrencode-libs
+* yum install google-authenticator
+* Use QR code and answer questions
+* sudo cp /etc/pam.d/sshd /etc/pam.d/sshd.bak
+* sudo nano /etc/pam.d/sshd
+* Add this to the bottom of the file "auth required pam_google_authenticator.so"
+* sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak
+* sudo nano /etc/ssh/sshd_config
+* Change the "ChallengeResponseAuthentication from no to yes
 
 **Setting up xubuntu-lan and xubuntu-wan**
 
