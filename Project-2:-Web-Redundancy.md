@@ -28,5 +28,6 @@
 
 * After making the changes use the following commands:
 > sudo netplan apply
+
 > sudo netplan try then press enter
 
