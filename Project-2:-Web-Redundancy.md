@@ -19,3 +19,14 @@
 
 **Project Plan**
 * I plan on starting with updating the vyos machines then moving to ha 1 and ha 2 machines to set them up. Then finishing the web machines.
+
+**ha1 and ha2 setup**
+* enter the command: sudo vi /etc/netplan/00-installer-config.yaml
+* enter the following config for ha1 and for ha2 change the .11 to a .12:
+
+![ha config](https://github.com/user-attachments/assets/193b3af6-8187-49ad-8178-5145ff710c5b)
+
+* After making the changes use the following commands:
+> sudo netplan apply
+> sudo netplan try then press enter
+
