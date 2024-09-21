@@ -24,7 +24,7 @@
 * enter the command: sudo vi /etc/netplan/00-installer-config.yaml
 * enter the following config for ha1 and for ha2 change the .11 to a .12:
 
-![ha config](https://github.com/user-attachments/assets/193b3af6-8187-49ad-8178-5145ff710c5b)
+![ha config](https://github.com/user-attachments/assets/96454236-6314-43d1-8555-4e23ec2a61fe)
 
 * After making the changes use the following commands:
 > sudo netplan apply
@@ -33,7 +33,3 @@
 
 **haproxy on ha1 and ha2**
 * Install HAProxy: apt install haproxy
-
-* HAProxy Config: (/etc/haproxy/haproxy.cfg)
-
-* Frontend Config:
