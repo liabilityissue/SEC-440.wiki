@@ -31,4 +31,6 @@
 > sudo netplan try then press enter
 
 **haproxy on ha1 and ha2**
-* Install HAProxy: apt install haproxy
+* Install HAProxy: 
+> apt install haproxy
+* On vyos machines do sudo systemctl enable haproxy
