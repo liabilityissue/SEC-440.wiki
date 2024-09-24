@@ -3,8 +3,7 @@
 * HAproxy is the preferred choice - but you can choose something else if you prefer
 * Remember - you will need to set up VRRP for OPT - as well as configure port forwarding rules for access from WAN to the load balancer(s)
 * web01 and web02 should have an index page that proclaims their hostname (example web01-hermoine, web02-hermione)
-* Web traffic from WAN should point to either web01 or web02.  If one of these servers goes down, the traffic should be routed to the other. 
-*  (HINT: that is what the load balancers are used for!)
+* Web traffic from WAN should point to either web01 or web02. If one of these servers goes down, the traffic should be routed to the other. (HINT: that is what the load balancers are used for!)
 * If one of your load balancers fails, service should not be interrupted but rather seamlessly move to the other load balancer
 * In other words, your load balancers should be a high availability pair. The preferred way to do that is to implement VRRP directly on the HAProxy servers (Hint: The is what the Linux service “keepalived” does)
 
