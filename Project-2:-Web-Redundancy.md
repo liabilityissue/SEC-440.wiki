@@ -34,3 +34,8 @@
 * Install HAProxy: 
 > apt install haproxy
 * On vyos machines do sudo systemctl enable haproxy
+
+**Keepalived**
+* Note you might have to run _sudo apt-get update_ to do this part
+* To install keepalived on the ha machines run sudo apt install keepalived
+* To edit the config file enter sudo vim /etc/keepalived/keepalived.cfg
