@@ -4,3 +4,14 @@
 
 * Deliverable 2:
 
+![crowbar](https://github.com/user-attachments/assets/1a436d98-9967-4806-8558-38a970b241ae)
+
+* Deliverable 3:
+
+![hydra](https://github.com/user-attachments/assets/bbe73978-a7eb-46ce-9cd3-79cb9743c13b)
+
+* Deliverable 4:
+
+![deliverable 4](https://github.com/user-attachments/assets/c7142661-b670-4268-836e-ed5ebca8f225)
+
+* Deliverable 5: 
