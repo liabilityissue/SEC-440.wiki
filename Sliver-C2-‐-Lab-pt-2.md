@@ -15,3 +15,8 @@
 ![deliverable 4](https://github.com/user-attachments/assets/c7142661-b670-4268-836e-ed5ebca8f225)
 
 * Deliverable 5: 
+
+![enumeration results](https://github.com/user-attachments/assets/55fa77aa-4ab3-48ff-b60a-515201abd145)
+
+* Deliverable 6:
+
