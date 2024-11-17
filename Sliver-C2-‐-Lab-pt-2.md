@@ -18,5 +18,16 @@
 
 ![enumeration results](https://github.com/user-attachments/assets/55fa77aa-4ab3-48ff-b60a-515201abd145)
 
+![users](https://github.com/user-attachments/assets/31821c99-f7af-4f09-950a-e590385d009e)
+
 * Deliverable 6:
 
+![Deliverable 6](https://github.com/user-attachments/assets/ac316b89-4377-4133-ba3c-430d4e27f329)
+
+* Deliverable 7:
+
+![deliverable 7 pt 1](https://github.com/user-attachments/assets/55e7db88-792b-41f6-9760-ad4fe74ea6c8)
+
+![deliverable 7 pt 2](https://github.com/user-attachments/assets/98a16ff2-e858-426a-a15e-9add87168b6c)
+
+* Deliverable 8:
