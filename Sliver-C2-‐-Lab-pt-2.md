@@ -32,5 +32,9 @@
 
 * Deliverable 8:
 
+![deliverable 8](https://github.com/user-attachments/assets/71d978f6-6895-4ce5-85ba-b50ff15ac989)
+
+* Deliverable 9:
+
 * Deliverable 13: 
 * * Part one was fairly easy for me to understand. This second part was a bit harder but i was able to figure it outish. I think the actual sliver itself isn't that bad but it's getting stuff to download/upload through the powershell or command prompt. I also don't like kkali so that may be a part of the problem lol.
