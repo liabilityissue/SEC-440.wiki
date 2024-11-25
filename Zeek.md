@@ -40,5 +40,24 @@
 ![start](https://github.com/user-attachments/assets/a3c3af3c-6c75-4b99-924b-3896816aa853)
 
 
-- Deliverable 3.3:
+- Deliverable 3.2:
 
+* df
+
+![df](https://github.com/user-attachments/assets/b3eaee10-6e00-4b2f-92c1-91a962338266)
+
+* Scripts
+
+![scripts](https://github.com/user-attachments/assets/f5ea5e57-d2f1-4c63-98f6-024bf8858c0d)
+
+* deploy - this stops and restarts the zeek service
+
+![deploy](https://github.com/user-attachments/assets/81be24e1-4020-44cd-8ad9-0d871c95cf1b)
+
+![base](https://github.com/user-attachments/assets/e0fc1a71-4bf3-466c-8a25-7ddb412384fe)
+
+![version](https://github.com/user-attachments/assets/4ae300c4-f498-46f1-a897-52d60f15623f)
+
+![logdit](https://github.com/user-attachments/assets/ab6c3cb4-48a4-45f0-a9dc-f4615f064ed6)
+
+* Deliverable 4.
