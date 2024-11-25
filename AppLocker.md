@@ -1,3 +1,4 @@
+_Some of the instructions have been copied from the instructors document_
 1. Make a new OU named AppLocker
 1. Make a new GPO named AppLocker
 1. Edit the new GPO.
