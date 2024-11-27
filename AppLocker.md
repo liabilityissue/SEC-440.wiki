@@ -18,7 +18,7 @@ _Some of the instructions have been copied from the instructors document_
 
 Deliverable 2:
 
-![deliverable 2](https://github.com/user-attachments/assets/eaa53a49-0731-4b9e-944f-b1bebbba735f)
+![deliverable2](https://github.com/user-attachments/assets/5e4f1409-815d-41ff-a861-859dc31371bf)
 
 1. Go to group policy management
 1. Add a new rule following similar steps as above with exception of going to the place below:
