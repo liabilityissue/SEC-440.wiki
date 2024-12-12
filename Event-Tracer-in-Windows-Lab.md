@@ -33,19 +33,4 @@
 
 ![etw deliverable 8](https://github.com/user-attachments/assets/2fa04a47-cd16-4ead-94d6-24863ce879a7)
 
-* Deliverable 9:
-
-![juliatrace1](https://github.com/user-attachments/assets/2f003e50-e476-4273-9a0f-24fa4138397a)
-![deliverable 9 paint](https://github.com/user-attachments/assets/f2310a12-9a0a-4187-84f9-082f0707ff80)
-![deliverable 9 notepad](https://github.com/user-attachments/assets/538e0a5e-c8dd-4dfd-a86b-e3130bbace95)
-
-* Deliverable 10:
-
-![deliverable 10](https://github.com/user-attachments/assets/d31a1e84-64b5-41ae-b5b3-fa347a005ce1)
-
-Cannot find this command anywhere.
-
-* Deliverable 11:
-* * The name is findme.dll
-* * The process was from downloading it
-* * Location: \Device\HarddiskVolume1\Users\Public\Downloads\findme.dll
+https://docs.google.com/document/d/1Z3N7WhF29VkWbZpKHLtiQFzqLVi84qfizpYYd3I5qKU/edit?tab=t.0
